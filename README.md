@@ -1,4 +1,6 @@
-# 基于 Jev 的电商客服 Agent
+# Relay
+
+**基于 Jev 判断模型的多级路由电商客服 Agent**
 
 系统采用分层路由处理电商客服请求。规则层处理固定问题，Jev 判断模型结合对话上下文识别用户意图，将请求分配到对应的业务流程。复杂或低置信度的请求由大模型编排工具。
 
@@ -96,8 +98,8 @@ flowchart TD
 需要 **Node.js 20+**。技术栈：Next.js App Router、React、TypeScript、Tailwind CSS；模型调用统一经过 OpenRouter。
 
 ```bash
-git clone https://github.com/yxtzan/jev-cs-agent.git
-cd jev-cs-agent
+git clone https://github.com/yxtzan/Relay.git
+cd Relay
 npm install
 test -f .env.local || cp .env.example .env.local
 ```

@@ -3,8 +3,8 @@ import { DemoTour } from "@/components/demo/DemoTour";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "栖木 QIMU",
-  description: "栖木 QIMU 女装 — 客服 Agent 演示",
+  title: "Relay · 电商客服 Agent",
+  description: "Relay 电商客服 Agent 演示 · 栖木 QIMU 女装",
 };
 
 export default function RootLayout({
