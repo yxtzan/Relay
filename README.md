@@ -96,8 +96,8 @@ flowchart TD
 需要 **Node.js 20+**。技术栈：Next.js App Router、React、TypeScript、Tailwind CSS；模型调用统一经过 OpenRouter。
 
 ```bash
-git clone https://github.com/yxtzan/qimu-cs-agent.git
-cd qimu-cs-agent
+git clone https://github.com/yxtzan/jev-cs-agent.git
+cd jev-cs-agent
 npm install
 test -f .env.local || cp .env.example .env.local
 ```
